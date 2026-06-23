@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <title>CarCulture Classics: Customers</title>
+</head>
+
+<body class="bg-gray-100">
+    <div class="bg-cyan-700 text-white p-4 w-full flex justify-between items-center">
+        <!-- Burger menu button for mobile view only -->
+        <div class="md:hidden">
+            <button class="burger-menu text-white px-4 rounded-md flex items-center text-4xl" onclick="openMenu();">
+                <i class="fas fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Company logo in the banner of the website -->
+        <picture>
+            <source media="(max-width: 980px)" srcset="../assets/white-transparent-logo.png">
+            <img class="h-12" src="../assets/left-white-transparent-logo.png" alt="Car Culture Classics Logo">
+        </picture>
+
+        <!-- Navigation bar for non mobile view only -->
+        <div class="flex align-center">
+            <ul class="hidden md:flex items-center space-x-6 font-bold px-4">
+                <li>
+                    <a class="flex transition duration-300 border-b-2 border-transparent text-white hover:cursor-pointer hover:border-white" href="dashboard/index.php">Home</a>
+                </li>
+                <li>
+                    <a class="flex transition duration-300 border-b-2 border-transparent text-white hover:cursor-pointer hover:border-white" href="customers/index.php">Customers</a>
+                </li>
+                <li>
+                    <a class="flex transition duration-300 border-b-2 border-transparent text-white hover:cursor-pointer hover:border-white" href="suppliers/index.php">Suppliers</a>
+                </li>
+                <li>
+                    <a class="flex transition duration-300 border-b-2 border-transparent text-white hover:cursor-pointer hover:border-white" href="orders/index.php">Orders</a>
+                </li>
+                <li>
+                    <a class="flex transition duration-300 border-b-2 border-transparent text-white hover:cursor-pointer hover:border-white" href="settings/index.php">Settings</a>
+                </li>
+            </ul>
+            <!-- Logout button -->
+            <div class="ml-4">
+                <form action="../lib/logout.php" method="POST">
+                    <button name="logout_admin" type="submit" class="align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 bg-white text-black hover:cursor-pointer active:opacity-[0.85] rounded-full">
+                        LOGOUT
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile navigation bar -->
+    <div id="mobile-nav" class="hidden md:hidden bg-cyan-700 text-white p-4">
+        <ul class="space-y-2">
+            <li>
+                <a href="dashboard/index.php" class="p-2 flex justify-center">Home</a>
+            </li>
+            <li>
+                <a href="customers/index.php" class="p-2 flex justify-center">Customers</a>
+            </li>
+            <li>
+                <a href="suppliers/index.php" class="p-2 flex justify-center">Suppliers</a>
+            </li>
+            <li>
+                <a href="orders/index.php" class="p-2 flex justify-center">Orders</a>
+            </li>
+            <li>
+                <a href="settings/index.php" class="p-2 flex justify-center">Settings</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Page body -->
+    <div class="container mx-auto py-8">
+        <div class="mb-8">
+            <div class="mb-4 text-center">
+                <h2 class="mb-4 text-2xl font-bold">Error 404</h2>
+                <p>Sorry, the page you are trying to access does not exist.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
